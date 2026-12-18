@@ -199,4 +199,150 @@ section {
         border-radius: 8px;
         box-shadow: 0 4px 8px rgba(0,0,0,0.2);
     }
-    
+
+.inventory-status {
+    min-height: 26px;
+    color: #cdeac0;
+}
+
+.inventory-status.error {
+    color: #ffb3b3;
+}
+
+.inventory-open {
+    padding: 6px 12px;
+    border: 1px solid #ffc000;
+    border-radius: 4px;
+    background-color: #ffc000;
+    color: #000;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.inventory-open:hover {
+    opacity: 0.8;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+.inventory-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.inventory-modal[hidden] {
+    display: none;
+}
+
+.inventory-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+
+.inventory-modal-dialog {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: min(720px, 100%);
+    max-height: 85vh;
+    background-color: #222;
+    color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.inventory-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px 14px;
+    background-color: #f9a;
+    border-radius: 6px 6px 0 0;
+}
+
+.inventory-modal-header h3 {
+    font-size: 18px;
+    color: #000;
+}
+
+.inventory-modal-close {
+    padding: 0 4px;
+    border: none;
+    background: none;
+    color: #000;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.inventory-modal-close:hover {
+    opacity: 0.7;
+}
+
+.inventory-modal-dialog > .inventory-status {
+    margin: 10px 14px 0;
+}
+
+.inventory-search {
+    display: block;
+    box-sizing: border-box;
+    width: calc(100% - 28px);
+    margin: 10px 14px 0;
+    padding: 8px 10px;
+    border: 1px solid #777;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.inventory-search:disabled {
+    opacity: 0.6;
+}
+
+.inventory-modal-dialog > .inventory-table-wrap {
+    flex: 1 1 auto;
+    margin: 10px 14px 14px;
+}
+
+.inventory-table-wrap {
+    max-height: 65vh;
+    overflow: auto;
+}
+
+.inventory-table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #222;
+    color: #fff;
+}
+
+.inventory-table-wrap th,
+.inventory-table-wrap td {
+    padding: 8px;
+    border: 1px solid #666;
+    text-align: left;
+    overflow-wrap: anywhere;
+}
+
+.inventory-table-wrap th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #333;
+}
+
+.inventory-table-wrap td {
+    white-space: pre-line;
+}
+
+.inventory-table-wrap tbody tr:hover {
+    background-color: #2e2e2e;
+}
