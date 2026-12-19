@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" href="images/小图标.png" type="image/png">
     <link rel="stylesheet" href="style.css">
-    <script src="pricing.js" defer></script>
     <title>AllenCode</title>
 </head>
 
@@ -136,43 +135,16 @@
                     <th>游戏名</th>
                     <th>区服</th>
                     <th>备注</th>
-                    <th>库存</th>
                 </tr>
                 <tr>
                     <td>弧光猎人</td>
                     <td>国服</td>
                     <td>尽力帮助撤离，因撤离失败损失的交易物品，<br>可凭该局安全口袋的截图或录像退款，<br>每局赠送一个暗门钥匙</td>
-                    <td><button type="button" class="inventory-open" data-game="弧光猎人" data-csv="弧光猎人库存.csv">查看库存</button></td>
                 </tr>
-                <!--新增游戏时按下面格式复制一行，并新建对应的“游戏名+库存.csv”
-                <tr>
-                    <td>彩虹岛</td>
-                    <td>国服</td>
-                    <td>备注内容</td>
-                    <td><button type="button" class="inventory-open" data-game="彩虹岛" data-csv="彩虹岛库存.csv">查看库存</button></td>
-                </tr>
-                -->
             </table>
+            <a class="inventory-link" href="https://www.kdocs.cn/l/ci6Vb9ZD7Gdr" target="_blank" rel="noopener noreferrer">查看可交易库存</a>
         </section>
     </main>
-
-    <div id="inventory-modal" class="inventory-modal" hidden>
-        <div class="inventory-modal-backdrop" data-close></div>
-        <div class="inventory-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="inventory-modal-title">
-            <div class="inventory-modal-header">
-                <h3 id="inventory-modal-title">库存</h3>
-                <button type="button" class="inventory-modal-close" data-close aria-label="关闭">×</button>
-            </div>
-            <p id="inventory-modal-status" class="inventory-status">正在加载库存...</p>
-            <input id="inventory-search" class="inventory-search" type="search" placeholder="搜索道具" aria-label="搜索道具" autocomplete="off" disabled>
-            <div class="inventory-table-wrap">
-                <table id="inventory-modal-table">
-                    <thead></thead>
-                    <tbody></tbody>
-                </table>
-            </div>
-        </div>
-    </div>
 </body>
 
 </html>
